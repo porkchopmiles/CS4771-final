@@ -7,3 +7,4 @@ matplotlib==3.10.8
 fastapi==0.128.2
 uvicorn==0.48.0
 pydantic==2.13.5
+mlflow==3.18.1 
